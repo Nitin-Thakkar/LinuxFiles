@@ -1,0 +1,52 @@
+https://www.digitalocean.com/community/tutorials/linux-commands#the-uname-and-whoami-commands
+
+PWD : Print Working Directory
+ls : list of Directory
+clear : clear console
+cd : change Directory
+mnt : mount any drive
+man : manual of any command
+mkdir : make directory
+rm : remove directory and file
+cp : copy files and folder
+mv : move files and folder
+cat : use to read the content of your file
+history : see the histroy of all the executed command
+head : reading file content from top ( Default it will show the first 10 lines)
+tail : Reding file content from last line of the file
+WC : word Count
+Whoami : Print the username
+chmod : change the mode / permission
+	Read : 4
+	Write : 2
+	Execute : 1
+Uname : Print Username
+vi : vi is file Editor
+	
+	:wq
+grep :  pattern maching
+
+find : find file or folder
+touch : create file without editor
+diff : check and read the content of two files
+sort : sort the content of the file
+
+
+
+cd /mnt/c	
+====================
+#!/bin/bash
+
+# Prompt the user for input
+echo "Enter the first number:"
+read num1
+
+echo "Enter the second number:"
+read num2
+
+# Calculate the sum
+sum=$((num1 + num2))
+
+# Print the result
+echo "The sum of $num1 and $num2 is: $sum"
+=====================
